@@ -1,0 +1,7 @@
+{
+  "package": "blackhawk-rescue-mission-script",
+  "target": "Blackhawk Rescue Mission 5",
+  "version": "v1.9.3",
+  "arch": "x86_64",
+  "salt": "cd953e"
+}
